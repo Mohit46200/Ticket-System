@@ -5,9 +5,7 @@ const API = axios.create({
 });
 
 export const getTickets = (params = {}) =>
-  API.get("/tickets", {
-    params
-  });
+  API.get("/tickets", { params });
 
 export const getTicket = (id) =>
   API.get(`/tickets/${id}`);
